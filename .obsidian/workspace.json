@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "f648c7d1fc3121ac",
+        "id": "a81aca569809ed26",
         "type": "tabs",
         "children": [
           {
-            "id": "d1b8c21b9ac054e5",
+            "id": "c7889eed1d420f29",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "People/Cultures/Kthum.md",
+                "file": "Bestiary/Flora/Ghost Trees.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,10 +28,203 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Kthum"
+              "title": "Ghost Trees"
+            }
+          },
+          {
+            "id": "2af6e9b7a23d8349",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Codex/Phenomena/Influence.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Influence"
+            }
+          },
+          {
+            "id": "74a3e3d148997ec5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Codex/Cosmology/Sun.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Sun"
+            }
+          },
+          {
+            "id": "a28b97a1be5c03f9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Codex/Phenomena/Mantles and Cultures.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Mantles and Cultures"
+            }
+          },
+          {
+            "id": "e5494183c862736e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "World Energy.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "World Energy"
+            }
+          },
+          {
+            "id": "1c8ec02e8164f3dd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Faith/Faith.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Faith"
+            }
+          },
+          {
+            "id": "cb231abf8d181e7f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Codex/Cosmology/Sun and Void.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Sun and Void"
+            }
+          },
+          {
+            "id": "84b2cb495db54f0d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Codex/Cosmology/Void.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Void"
+            }
+          },
+          {
+            "id": "e9291d850b7afac8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Sequoia Foundations (OLD).md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Sequoia Foundations (OLD)"
             }
           }
-        ]
+        ],
+        "currentTab": 8
       }
     ],
     "direction": "vertical"
@@ -52,7 +245,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -98,7 +293,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "People/Cultures/Kthum.md",
+                "file": "Sequoia Foundations (OLD).md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -164,12 +359,12 @@
                   "repelStrength": 10,
                   "linkStrength": 1,
                   "linkDistance": 100,
-                  "scale": 0.7132754626224476,
+                  "scale": 0.0078125,
                   "close": true
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Graph of Kthum"
+              "title": "Local graph"
             }
           }
         ]
@@ -187,12 +382,36 @@
         "type": "tabs",
         "children": [
           {
+            "id": "a658d9be9fb5348e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Codex/History/General History.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "8831a314f2f64c59",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "spreadsheet",
+              "title": "Advanced Tables"
+            }
+          },
+          {
             "id": "507e361efe6257d0",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Rework edit.md",
+                "file": "Codex/History/General History.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -202,25 +421,11 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Rework edit"
+              "title": "Backlinks"
             }
           },
           {
-            "id": "a658d9be9fb5348e",
-            "type": "leaf",
-            "state": {
-              "type": "outgoing-link",
-              "state": {
-                "file": "Rework edit.md",
-                "linksCollapsed": false,
-                "unlinkedCollapsed": true
-              },
-              "icon": "links-going-out",
-              "title": "Outgoing links from Rework edit"
-            }
-          },
-          {
-            "id": "182b52e53304c5f0",
+            "id": "262c2f86d8dca2c6",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -235,122 +440,32 @@
             }
           },
           {
-            "id": "2853f6afd4ec3e14",
+            "id": "5f095af597701c6c",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "z-Meta/Names.md",
+                "file": "Codex/History/General History.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Names"
-            }
-          },
-          {
-            "id": "abc6f49df51d03f1",
-            "type": "leaf",
-            "state": {
-              "type": "git-view",
-              "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
-            }
-          },
-          {
-            "id": "8831a314f2f64c59",
-            "type": "leaf",
-            "state": {
-              "type": "advanced-tables-toolbar",
-              "state": {},
-              "icon": "spreadsheet",
-              "title": "Advanced Tables"
-            }
-          },
-          {
-            "id": "c68da2b72ca14a8d",
-            "type": "leaf",
-            "state": {
-              "type": "CALENDARIUM",
-              "icon": "CALENDARIUM",
-              "title": "Calendarium"
-            }
-          },
-          {
-            "id": "2e2dff9845c898bb",
-            "type": "leaf",
-            "state": {
-              "type": "CALENDARIUM",
-              "state": {},
-              "icon": "CALENDARIUM",
-              "title": "Calendarium"
-            }
-          },
-          {
-            "id": "256d42f94d865924",
-            "type": "leaf",
-            "state": {
-              "type": "CALENDARIUM",
-              "state": {},
-              "icon": "CALENDARIUM",
-              "title": "Calendarium"
-            }
-          },
-          {
-            "id": "8b414486526f2a31",
-            "type": "leaf",
-            "state": {
-              "type": "CALENDARIUM",
-              "state": {},
-              "icon": "CALENDARIUM",
-              "title": "Calendarium"
-            }
-          },
-          {
-            "id": "bf7271e008e4a951",
-            "type": "leaf",
-            "state": {
-              "type": "CALENDARIUM",
-              "state": {},
-              "icon": "CALENDARIUM",
-              "title": "Calendarium"
-            }
-          },
-          {
-            "id": "df3b0ce6a3d4fb1f",
-            "type": "leaf",
-            "state": {
-              "type": "CALENDARIUM",
-              "state": {},
-              "icon": "CALENDARIUM",
-              "title": "Calendarium"
-            }
-          },
-          {
-            "id": "7f9a92e7e8a274a3",
-            "type": "leaf",
-            "state": {
-              "type": "CALENDARIUM",
-              "state": {},
-              "icon": "CALENDARIUM",
-              "title": "Calendarium"
+              "title": "Outline"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 684.5
+    "width": 223.5
   },
   "left-ribbon": {
     "hiddenItems": {
-      "graph:Open graph view": false,
-      "bases:Create new base": false,
-      "fantasy-content-generator:Fantasy Generators": false,
       "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "fantasy-content-generator:Fantasy Generators": false,
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
@@ -358,49 +473,53 @@
       "obsidian-git:Open Git source control": false,
       "table-editor-obsidian:Advanced Tables Toolbar": false,
       "templater-obsidian:Templater": false,
+      "bases:Create new base": false,
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "c68da2b72ca14a8d",
+  "active": "e9291d850b7afac8",
   "lastOpenFiles": [
-    "People/Cultures/Mangrove Divers.md",
-    "People/Cultures/Ulcers.md",
-    "People/Cultures/Kthum.md",
-    "People/Cultures/Driftfleet.md",
-    "People/Cultures/Ikasik.md",
-    "People/Cultures/Ashscales.md",
-    "People/People.md",
-    "Factions/Nations/Arveian Imperium.md",
-    "Sequoia Foundations.md",
-    "Freedom-Permanence Faction.md",
-    "Transcript of raw rework.md",
-    "Bestiary/Fauna/Hepyr.md",
-    "Bestiary/Fauna/Animals.md",
-    "Bestiary/Fauna/Pearlbird.md",
-    "Codex/Cosmology/Sequoia.md",
-    "Codex/Cosmology/Outer Edge.md",
     "Codex/Cosmology/Void.md",
-    "z-Meta/Names.md",
-    "z-Meta/-Slush Pile.md",
-    "Codex/Cosmology/Star-Serpents.md",
+    "Codex/Cosmology/Sun and Void.md",
+    "Fixation.md",
+    "Codex/Phenomena/Influence.md",
+    "New Shit.md",
+    "Items/Materials/-Exotic Materials.md",
+    "Sequoia Foundations (OLD).md",
     "Codex/Cosmology/Sun.md",
-    "Codex/Cosmology/Reality shadows.md",
-    "Codex/Technology/Magipunk.md",
-    "Codex/Magic/Immortals.md",
-    "Bestiary/Monstrum/Void Souls.md",
-    "Bestiary/Monstrum/Phoenix.md",
+    "Bestiary/Flora/Ghost Trees.md",
+    "Temp list of Mantles.md",
+    "Void Beasts.md",
     "Untitled.base",
+    "Faith/Pantheons/The Struggle.md",
+    "Faith/Pantheons/The Mob (Eastern Pantheon).md",
+    "Salient Ideas from worldbuilding channel.md",
+    "z-Meta/-Slush Pile.md",
+    "z-Meta/Names.md",
+    "Magic Item Crafting.md",
+    "Divine Energy.md",
+    "Notes from various resources.md",
+    "Faith/Pantheons/Totem Host (Western Pantheon).md",
+    "Templates/PantheonTemplate.md",
+    "Codex/Calendar.md",
+    "Codex/History/General History.md",
+    "Templates/HistoryTemplate.md",
+    "Codex/History/Origin Story.md",
+    "Faith/Faith.md",
+    "zzAttachments/Mantles-Cultures.png",
+    "zzAttachments/Map.png",
+    "zzAttachments/Red Law Banner.png",
+    "Codex/Mantles",
+    "Pasted image 20260926174456.png",
+    "Pasted image 20260926174454.png",
     "Untitled 1.base",
+    "Untitled 2.base",
     "Untitled 5.base",
     "Untitled 4.base",
     "Untitled 3.base",
-    "Untitled 2.base",
     "zOldTemplates",
     "zNewTemplates",
-    "zzAttachments/Pasted image 20250523220041.png",
     "Untitled 6.base",
-    "Untitled 9.base",
-    "zzAttachments/Pasted image 20250430134230.png",
     "Pasted image 20260325213634.png",
     "Locations/Geography/Untitled.canvas",
     "Pasted image 20250430134221.png",

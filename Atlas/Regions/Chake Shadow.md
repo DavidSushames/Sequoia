@@ -5,6 +5,7 @@ continent:
 type: Reality Shadow
 noteStatus: WIP
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |

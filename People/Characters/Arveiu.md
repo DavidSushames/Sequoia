@@ -3,6 +3,7 @@ culture: "[[Arveian Imperium]]"
 faction: "[[Arveian Imperium]]"
 noteStatus: WIP
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |

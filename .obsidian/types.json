@@ -7,6 +7,7 @@
     "noteStatus": "text",
     "diet": "text",
     "factions-involved": "multitext",
-    "continent": "multitext"
+    "continent": "multitext",
+    "type": "multitext"
   }
 }

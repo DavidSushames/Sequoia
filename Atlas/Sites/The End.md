@@ -7,6 +7,7 @@ noteStatus: WIP
 aliases:
   - Black Isle
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |

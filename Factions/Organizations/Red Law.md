@@ -4,6 +4,7 @@ continent:
 leader:
 noteStatus: WIP
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |
@@ -36,4 +37,4 @@ Their banner is red, with a stylized white anatomical heart in the center.
 
 ## Relations
 
-![[Pasted image 20250430134230.png]]
+![[Red Law Banner.png]]

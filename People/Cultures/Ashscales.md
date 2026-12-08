@@ -4,6 +4,7 @@ continent:
   - "[[Eiaro]]"
 noteStatus:
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |

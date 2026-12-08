@@ -1,0 +1,7 @@
+[[Souls]]
+[[Sun and Void]]
+[[Mantles and Cultures]]
+[[World Energy]]
+[[Divine Energy]]
+[[Faith]]
+[[Influence]]

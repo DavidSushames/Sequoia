@@ -3,6 +3,7 @@ parentLocation:
 type:
 noteStatus:
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |

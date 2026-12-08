@@ -3,6 +3,7 @@ parentLocation: "[[Sequoia]]"
 pantheon: NONE
 noteStatus: WIP
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |

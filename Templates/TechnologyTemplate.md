@@ -4,6 +4,7 @@ continent:
 faction:
 noteStatus:
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |

@@ -6,6 +6,7 @@ continent:
 type: Desert
 noteStatus: WIP
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |

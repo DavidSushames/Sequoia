@@ -1,7 +1,8 @@
 ---
 parentLocation:
 continent:
-date:
+startdate:
+enddate:
 involvedParties:
 noteStatus:
 ---
@@ -11,7 +12,7 @@ noteStatus:
 > | | |
 > |------|-------|
 > | Location | `=this.parentLocation` |
-> | Date | `=this.date` |
+> | Dates | `=this.startdate` - `=this.enddate` |
 > | Involved Parties  | `=this.involvedParties` |
 
 ## Overview

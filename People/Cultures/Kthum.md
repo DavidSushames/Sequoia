@@ -4,6 +4,7 @@ continent:
   - "[[Leqan]]"
 noteStatus: WIP
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | Stat | Value |

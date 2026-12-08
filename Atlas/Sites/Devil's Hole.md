@@ -4,6 +4,7 @@ continent:
 type:
 noteStatus: WIP
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |

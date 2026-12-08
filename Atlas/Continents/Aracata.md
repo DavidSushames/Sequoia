@@ -3,6 +3,7 @@ parentLocation: "[[Sequoia]]"
 pantheon: "[[The Mob (Eastern Pantheon)]]"
 noteStatus: WIP
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > |  | |

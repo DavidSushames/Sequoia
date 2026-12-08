@@ -3,6 +3,7 @@ culture:
 faction:
 noteStatus:
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |

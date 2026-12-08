@@ -1,4 +1,5 @@
 This is a file with a whole bunch of cool names that I might use somewhere:
+
 Aia
 Yoros
 Faraad
@@ -172,10 +173,63 @@ Audain
 Rhoden
 Gabor
 Martai
+Taycor
+Kaur
+Skuse
+Zakon
+Houlker
+Pesican
+Aquinos
+Tasfaer
+Sherlau
+Euraot
+Clyro
+Nglaru
+Aviot
+Lazaril
+Daysh/Daish
+Aquilo
+Arashid
+Ohg
+Rarin
+McQuillan 
+Huarin
+Martai
+Amintesc
+Epen
+Saat
+Devolk
+Geismar
+Kraal
+Magson
+Kell/Kells
+Montilla
+Rabson
+Tomlinson
+Alaric/Aleric
+Cuthbert
+Ramasam
+
+
+
+Yarunaj
+Yarubef
+Crahm
+Lipra
+Yamm
+Enuj
+Yaluj
+Tsugua
+Rebtempes
+Rebotco
+Rebmevon
+Rebdemec 
 
 steal names from the Ars Goetia, and from quadrangles of Mars/Venus/Mercury
 
 Ixaret, Hickoryholt, Hell 2, Skarlang, Ostelottz, Quelm, Thais
+
+Butterly names tbh. Ciproeta, Atala.
 
 100 NPC Names Your Players Will Remember (Probably) – Part One: Car Names
 Acura – maybe put the emphasis on the second syllable...Ajax...Alfa Romeo...Altima...Argo – also the ship from Jason and the Argonauts!...Artura...Audi...Austin...
@@ -205,4 +259,4 @@ Urus
 Wartburg....Wendax....Wingle
 Zender
 
- 
+ Name diseases by going Colour or Location + Flu/Fever/Sickness

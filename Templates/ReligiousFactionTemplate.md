@@ -4,6 +4,7 @@ leader:
 patronDeity:
 noteStatus:
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |

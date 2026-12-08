@@ -3,6 +3,7 @@ owner:
 creator:
 noteStatus: WIP
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |

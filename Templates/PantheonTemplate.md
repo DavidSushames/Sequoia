@@ -3,6 +3,7 @@ continent:
 gods: []
 noteStatus:
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |
@@ -12,11 +13,11 @@ noteStatus:
 
 ## Overview
 
-## Gods
-| Name | Domain | Notes |
-| ---- | ------ | ----- |
-|      |        |       |
+## Gods  
+| Name | Domain | Mantle | Notes |
+| ---- | ------ | ------ | ----- |
+|      |        |        |       |
 
-## Worship & Practices
+## Regional Variations
 
-## Relations with Other Pantheons
+## Internal Relations

@@ -4,6 +4,7 @@ continent:
 type:
 noteStatus:
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |

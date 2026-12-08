@@ -1,0 +1,5 @@
+Cultures braid. Tapestry?
+Dead cultures Appalachia.
+
+World energy is the most common form of energy. It flows through everything, and is locally "coloured" by cultures in the area.
+As a person's soul fills up with a culture's world energy, it starts to affect their physical form. Those who embrace a culture start to take on physical traits of that culture. An arboreal culture might have long limbs for climbing and a better sense of balance, while a desert culture might be better as regulating their body temperature. You have to actually adopt the culture, it's not just a proximity thing. Once you switch to the new culture node, you'll start taking in the local world energy, slowly replacing that of your old culture. So "that weird outsider guy" will stay the same until he starts participating in cultural norms and such

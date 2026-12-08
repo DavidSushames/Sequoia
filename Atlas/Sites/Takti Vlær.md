@@ -5,6 +5,7 @@ continent:
 type: Institution
 noteStatus:
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |

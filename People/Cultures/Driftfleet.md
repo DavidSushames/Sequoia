@@ -1,9 +1,10 @@
 ---
-parentLocation: Ocean
+parentLocation: "[[Sequoia]]"
 continent:
   - n/a
 noteStatus:
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |

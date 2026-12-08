@@ -198,7 +198,7 @@ RO saw that MW favoured him, and took a chance by making him a phase lord, hopef
 
 Gods make magic, but it's limited. If people use it in a way that isn't conductive to the god's plans, they get pissed.
 They are competing against each other, playing the long game.
-Small gods are nice, big gods are dicks. This is because they have more options and don't have to be generous or forgiving any more.
+Small gods are nice, big gods are dicks. This is because they have more options and don't have to be generous or forgiving to retain followers.
 What does this mean for godpacts?
 A godpact is an investment by a god, in the hopes that the person will further the god's plans.
 
@@ -241,3 +241,43 @@ It's all in <Offworld>'s territory, and they won't stand for killing in their te
 <Foundry> was a Sovereign mining expedition, sent to scope out the acid. They have acid weaponry, because they've been here a while.
 <Sovereign> wants the acid, now they know it's hella profitable.
 <Glitchers> are a group of... pirates? Nomads who can sorta phase in/out of existence. Probably due to exotics or subreal stuff. Very good at stealing stuff when you can hop through walls. 
+
+TIME: why the adventure is happening now.
+PLACE: where the adventure is taking place.
+ADVERSARY: the bad guy
+FANTASTICAL: what it says on the tin.
+Combine these things to get cool shit happening in the adventure.
+
+Reality from the sun should be able to be carried by wind. Very cool.
+
+Change from 4 pantheons to 3. Drop the sun/void, those are effectively Eldritch horrors with cultists and such rather than regional gods. Also switch up how continents are laid out.
+
+Stilts are cool.
+
+"What do you want, *beast*?" Spoken as a slur. Deliberately crippled Symbolic soul in order to cause Animal like strength. Super soldier but also terrible. Shock troops but unruly. Sid, Victor, or possibly Sabertooth.
+
+Koimatua - split up the body of the Big Animal (elder beast x2 size?) that you catch. Otherwise its soul overwhelms you.
+
+Southern Pantheon:
+Turtle and Snake
+Deer and... Boar? I'd like Bull (bison, aurochs, buffalo), but cows are herd animals.
+Deer is a rogue god. Went mad when Bull (or whoever it was, the shrine is smashed so we don't know.) died/was unmade. Leshen, skinwalkers, notdeer, moose.
+
+The harmony of overwhelming and collective murder.
+
+Spells are better in different situations. Fire when hot, movement when fast, etc. 
+
+The signet collector. Guy who murders nobles.
+
+https://rpg.krassekunst.de/2022/04/12/slush-pile-1/
+
+A culture that tried to culturally eugenics itself, but in doing so lost the drive to keep the project going.
+
+A group of monks or something that can detach their soul to go off Astral projecting. Not forever, as the body goes kinda feral while doing so, and also the Void notices. See the Dead Delver class.
+Can possess their own corpse to fight beyond death, for a time.
+
+Each god had several faces depending on the place, but they're the same guy. As in they know that you've done service for their other facets. DID maybe? 
+
+Everyone needs salt. It keeps food fresh and stops you from dying in winter. Salt sources, low salt areas, salt lords, salt roads, salt taxes.
+
+Fuel (wood) only goes downhill (rivers). Peat exists, but coal and oil do not. So you need alternative fuel sources. Flame spirits can only do so much probably. Charcoal eats lots of wood. Peat coke might work for steel? Animal (whale) oil?

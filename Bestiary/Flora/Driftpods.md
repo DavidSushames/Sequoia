@@ -4,6 +4,7 @@ type:
 noteStatus:
 domesticated:
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |

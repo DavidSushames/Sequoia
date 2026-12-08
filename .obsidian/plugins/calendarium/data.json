@@ -1,10 +1,291 @@
 {
   "autoParse": false,
-  "calendars": [],
+  "calendars": [
+    {
+      "name": "Sequoian Calendar",
+      "description": "",
+      "id": "ID_3a69495b19e8",
+      "showIntercalarySeparately": true,
+      "static": {
+        "incrementDay": false,
+        "firstWeekDay": 0,
+        "overflow": false,
+        "weekdays": [
+          {
+            "type": "day",
+            "name": "Mondal",
+            "id": "ID_594b18bb48d8"
+          },
+          {
+            "type": "day",
+            "name": "Kindal",
+            "id": "ID_c80a1b5a2a48"
+          },
+          {
+            "type": "day",
+            "name": "Mitdal",
+            "id": "ID_781bbab90b1b"
+          },
+          {
+            "type": "day",
+            "name": "Freidal",
+            "id": "ID_cb78d8fa0a29"
+          },
+          {
+            "type": "day",
+            "name": "Vitdal",
+            "id": "ID_da0aa8daa82a"
+          },
+          {
+            "type": "day",
+            "name": "Sondal",
+            "id": "ID_79e8db7afa69"
+          }
+        ],
+        "months": [
+          {
+            "type": "month",
+            "name": "Rainrise",
+            "length": 30,
+            "id": "ID_99b95ab8182b",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "type": "month",
+            "name": "Redtide",
+            "length": 30,
+            "id": "ID_98eb6b5aaaf8",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "type": "month",
+            "name": "Rainset",
+            "length": 30,
+            "id": "ID_d8f959fbc9cb",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "type": "month",
+            "name": "Sunrise",
+            "length": 30,
+            "id": "ID_0849e9d9981a",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "type": "month",
+            "name": "Highsummer",
+            "length": 30,
+            "id": "ID_fb3abb18ba1b",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "type": "month",
+            "name": "Sunset",
+            "length": 30,
+            "id": "ID_296bd83b8979",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "type": "month",
+            "name": "Stormrise",
+            "length": 30,
+            "id": "ID_8b394afa6a5b",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "type": "month",
+            "name": "Reaping",
+            "length": 30,
+            "id": "ID_e978b9a9798a",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "type": "month",
+            "name": "Stormset",
+            "length": 30,
+            "id": "ID_28cbdbe9a8bb",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "type": "month",
+            "name": "Frostrise",
+            "length": 30,
+            "id": "ID_0968c91848ab",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "type": "month",
+            "name": "Deadwinter",
+            "length": 30,
+            "id": "ID_9a78a86bea38",
+            "interval": 1,
+            "offset": 0
+          },
+          {
+            "type": "month",
+            "name": "Frostset",
+            "length": 30,
+            "id": "ID_4b6b286bd97a",
+            "interval": 1,
+            "offset": 0
+          }
+        ],
+        "moons": [],
+        "displayMoons": false,
+        "displayDayNumber": false,
+        "leapDays": [],
+        "eras": [],
+        "padMonths": 2,
+        "padDays": 2,
+        "years": [],
+        "useCustomYears": false
+      },
+      "seasonal": {
+        "seasons": [
+          {
+            "id": "ID_ebf89b1a1a69",
+            "name": "Spring",
+            "color": "#a1fe9a",
+            "type": "Dated",
+            "kind": "None",
+            "month": 0,
+            "day": 1,
+            "weatherOffset": 30,
+            "weatherPeak": 30,
+            "weather": {
+              "tempRange": [
+                9.5,
+                21
+              ],
+              "precipitationChance": 0.75,
+              "precipitationIntensity": 0.25,
+              "cloudy": 0.55,
+              "windy": 0.25
+            }
+          },
+          {
+            "id": "ID_2bb88ad9683a",
+            "name": "Summer",
+            "color": "#ffe32e",
+            "type": "Dated",
+            "kind": "None",
+            "month": 3,
+            "day": 1,
+            "weatherOffset": 43,
+            "weatherPeak": 6
+          },
+          {
+            "id": "ID_3a08bb9bbb29",
+            "name": "Autumn",
+            "color": "#ff9147",
+            "type": "Dated",
+            "kind": "None",
+            "month": 6,
+            "day": 1,
+            "weatherOffset": 31,
+            "weatherPeak": 30
+          },
+          {
+            "id": "ID_f82adab94889",
+            "name": "Winter",
+            "color": "#80c8ff",
+            "type": "Dated",
+            "kind": "None",
+            "month": 9,
+            "day": 1,
+            "weatherOffset": 43,
+            "weatherPeak": 6
+          }
+        ],
+        "offset": 0,
+        "type": "Dated",
+        "displayColors": true,
+        "interpolateColors": true,
+        "weather": {
+          "enabled": true,
+          "seed": 707000801,
+          "tempUnits": "Metric",
+          "windUnits": "Metric",
+          "primaryWindDirection": "E"
+        }
+      },
+      "locations": {
+        "locations": []
+      },
+      "current": {
+        "day": 24,
+        "month": 2,
+        "year": 2496
+      },
+      "events": [
+        {
+          "name": "Midnight Sun",
+          "description": null,
+          "date": {
+            "month": 4,
+            "day": [
+              13,
+              18
+            ],
+            "year": [
+              null,
+              null
+            ]
+          },
+          "id": "ID_b9ba784b5a98",
+          "note": null,
+          "category": null,
+          "sort": {
+            "timestamp": 5e-324,
+            "order": ""
+          },
+          "type": "Recurring"
+        },
+        {
+          "name": "Perpetual Night",
+          "description": null,
+          "date": {
+            "month": 10,
+            "day": [
+              13,
+              18
+            ],
+            "year": [
+              null,
+              null
+            ]
+          },
+          "id": "ID_18d92bdbab0a",
+          "note": null,
+          "category": null,
+          "sort": {
+            "timestamp": 5e-324,
+            "order": ""
+          },
+          "type": "Recurring"
+        }
+      ],
+      "categories": [],
+      "path": [],
+      "supportInlineEvents": false,
+      "inlineEventTag": "#inline-events",
+      "dateFormat": "DD-MMMM-Y"
+    }
+  ],
   "configDirectory": null,
   "dailyNotes": false,
   "dateFormat": "YYYY-MM-DD",
-  "defaultCalendar": null,
+  "defaultCalendar": "ID_3a69495b19e8",
   "eventPreview": false,
   "exit": {
     "saving": false,

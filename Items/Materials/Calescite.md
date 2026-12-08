@@ -2,6 +2,7 @@
 origin:
 noteStatus: WIP
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |

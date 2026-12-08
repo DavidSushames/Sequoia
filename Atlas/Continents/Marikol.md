@@ -1,8 +1,9 @@
 ---
 parentLocation: "[[Sequoia]]"
-pantheon: "[[The Balance (Southern Pantheon)]]"
+pantheon: "[[Totem Host (Western Pantheon)]]"
 noteStatus: WIP
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |

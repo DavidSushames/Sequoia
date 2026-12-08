@@ -3,6 +3,7 @@ parentLocation: "[[Sequoia]]"
 pantheon: "[[Totem Host (Western Pantheon)]]"
 noteStatus: WIP
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |

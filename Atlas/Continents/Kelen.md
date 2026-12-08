@@ -1,8 +1,9 @@
 ---
 parentLocation: "[[Sequoia]]"
-pantheon: "[[Triptych (Northern Pantheon)]]"
+pantheon: "[[The Triptych (Northern Pantheon)]]"
 noteStatus: WIP
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |

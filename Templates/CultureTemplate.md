@@ -3,6 +3,7 @@ parentLocation:
 continent:
 noteStatus:
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |

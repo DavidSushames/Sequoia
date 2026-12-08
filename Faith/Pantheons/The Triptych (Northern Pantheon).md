@@ -3,6 +3,7 @@ continent:
 gods: []
 noteStatus:
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |

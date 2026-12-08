@@ -5,6 +5,7 @@ continent:
 leader: "[[Arveiu]]"
 noteStatus:
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |

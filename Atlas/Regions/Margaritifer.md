@@ -5,6 +5,7 @@ continent:
 type: Island
 noteStatus:
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |

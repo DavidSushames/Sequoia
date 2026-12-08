@@ -5,6 +5,7 @@ diet:
 domesticated:
 noteStatus:
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |

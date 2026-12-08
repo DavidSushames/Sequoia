@@ -1,7 +1,7 @@
 List of different governance structures to chop and drop into different cities.
 
 Faction Advisors:
-Several different factions in the city (farmers, builders, military, merchants, etc) each have a representative on the council. They are there to advise the local chosen of the god on what issues need attention.
+Several different factions in the city (farmers, builders, military, merchants, etc) each have a representative on the council. They are there to advise the local leader on what issues need attention.
 
 Venerated Ancestor:
 The Penderach lies in a gilded coffin.
@@ -17,7 +17,7 @@ A pair of leaders who hate each other are given power. They are chosen for their
 They have full power over the govt for a specified set of time. the goal is that, so long as they hate each other, they will work together for the good of the people overall but will act as their own *checks and balances* because they'll do anything to keep the other from gaining more power than themselves.
 
 Destitute Prophets:
-The city has a caste system. Your caste is not determined by birth, but by what the prophets decree. The prophet caste determines which caste others are in, and can promote/demote people into higher or lower castes. The prophet caste is the lowest of all castes, living in squalor. Prophets are godpacted to the god of fates. There are other castes that dont fit into the ladder, such as the General caste, where they can command armies, but have no political power outside of the army. This ensures that they don't do stupid political moves and get assasinated, meaning that the best generals stay alive, so the army stays strong.
+The city has a caste system. Your caste is not determined by birth, but by what the prophets decree. The prophet caste determines which caste others are in, and can promote/demote people into higher or lower castes. The prophet caste is the lowest of all castes, living in squalor. There are other castes that dont fit into the ladder, such as the General caste, where they can command armies, but have no political power outside of the army. This ensures that they don't do stupid political moves and get assasinated, meaning that the best generals stay alive, so the army stays strong.
 
 Accountability from Violence:
 Punishment for crimes is relative to the power of the individual who is guilty.

@@ -5,6 +5,7 @@ continent:
 type: River
 noteStatus: WIP
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | Stat | Value |

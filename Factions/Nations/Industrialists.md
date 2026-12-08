@@ -6,6 +6,7 @@ continent:
 leader:
 noteStatus: WIP
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |

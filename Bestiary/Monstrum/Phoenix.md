@@ -5,6 +5,7 @@ size:
 diet:
 noteStatus:
 ---
+
 > [!infobox]
 > # `=this.file.name`
 > | | |
